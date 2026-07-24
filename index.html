@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chrisanti | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#434843",
+                    "surface": "#fbf9f8",
+                    "surface-container-high": "#eae8e7",
+                    "surface-bright": "#fbf9f8",
+                    "background": "#fbf9f8",
+                    "tertiary-fixed-dim": "#b8c8da",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#524436",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#f3f0f0",
+                    "primary-fixed-dim": "#bccabd",
+                    "surface-tint": "#546257",
+                    "outline": "#747873",
+                    "on-primary-container": "#253229",
+                    "on-primary-fixed-variant": "#3d4a40",
+                    "on-tertiary-container": "#21303e",
+                    "secondary": "#6b5c4c",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#8898a9",
+                    "inverse-surface": "#303030",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#121e16",
+                    "primary-fixed": "#d8e6d9",
+                    "secondary-container": "#f4dfcb",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#394857",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#d7c3b0",
+                    "surface-variant": "#e4e2e1",
+                    "on-secondary-container": "#716252",
+                    "inverse-primary": "#bccabd",
+                    "secondary-fixed": "#f4dfcb",
+                    "primary-container": "#8c9a8e",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#0d1d2a",
+                    "surface-container": "#f0eded",
+                    "surface-container-highest": "#e4e2e1",
+                    "surface-container-low": "#f6f3f2",
+                    "primary": "#546257",
+                    "on-background": "#1b1c1c",
+                    "outline-variant": "#c3c8c2",
+                    "tertiary-fixed": "#d4e4f6",
+                    "on-secondary-fixed": "#241a0e",
+                    "tertiary": "#50606f",
+                    "on-surface": "#1b1c1c",
+                    "surface-dim": "#dcd9d9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap-mobile": "64px",
+                    "gutter": "24px",
+                    "section-gap-desktop": "120px",
+                    "base": "8px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Source Serif 4"],
+                    "display-lg": ["Source Serif 4"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-sm": ["Source Serif 4"],
+                    "label-md": ["Hanken Grotesk"],
+                    "headline-md": ["Source Serif 4"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f8;
+            color: #1b1c1c;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .timeline-line {
+            background: linear-gradient(to right, transparent, #546257 15%, #546257 85%, transparent);
+        }
+        .glass-header {
+            backdrop-filter: blur(12px);
+            background-color: rgba(251, 249, 248, 0.8);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 glass-header border-b border-outline-variant/30 shadow-sm transition-all duration-300">
+<nav class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-sm text-primary transition-all duration-300 hover:opacity-70" href="#">Chrisanti</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary border-b-2 border-primary pb-1 transition-all duration-300" href="#hero">Hero</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#about">About</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#vision">Vision</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#portfolio">Portfolio</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#contact">Contact</a>
+</div>
+<a class="bg-primary text-on-primary px-8 py-3 font-label-md text-label-md uppercase tracking-wider rounded-DEFAULT hover:opacity-90 transition-all" href="#contact">Let's Talk</a>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-center items-center pt-24 px-gutter text-center" id="hero">
+<div class="max-w-4xl mx-auto space-y-8">
+<div class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase tracking-widest rounded-full mb-4">
+                    Future Notary &amp; Entrepreneur
+                </div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">Chrisanti</h1>
+<p class="font-headline-sm text-headline-sm text-secondary max-w-2xl mx-auto leading-relaxed">
+                    Calon Notaris | Pengusaha Kos 12 Cabang | Web &amp; Tech Enthusiast
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center pt-8">
+<a class="bg-primary text-on-primary px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:shadow-lg transition-all flex items-center justify-center gap-2" href="#portfolio">
+                        Lihat Karya Saya
+                        <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="border border-outline text-on-surface px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-surface-container-high transition-all" href="#contact">
+                        Hubungi Saya
+                    </a>
+</div>
+</div>
+<!-- Atmospheric Visual Element -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
+<span class="material-symbols-outlined text-primary text-4xl">expand_more</span>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto grid md:grid-grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A professional yet warm smart-casual portrait of a young woman with a determined look, standing in a brightly lit, minimalist architectural space with soft beige walls. The lighting is editorial and soft, emphasizing a high-end portfolio aesthetic that blends legal professionalism with modern entrepreneurship vibes. Warm tones and Sage Green accents are present in her attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBhD7WijeuYQKzHn_4MVzjjUWxFe0N9eoMoZPJVO29tvRrfARDVQtp5a8VMD3WjV_Qaav9GPR6fQCzrAViY8QlprjbCofm6l4UR4aTvUdEAjdUUSZYAEWK7yjU5cI2NzZzm2E00p3GsZWbOgkMRvc7ryT6H9I4C8u6rj3jzVp9P797f8Bvh0iuOv5-yo1UmOFNldt4sSO-t9N_IJxk5_7GsYH3fghGg2JDHYTAKEMJmDFcNPXiR9nMshA1VOUoyBppLJRfgKjOvA"/>
+</div>
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/10 -z-10"></div>
+</div>
+<div class="md:col-span-7 space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary">Membangun Fondasi Masa Depan</h2>
+<div class="space-y-4 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+<p>
+                            Saat ini saya sedang menempuh pendidikan di SMA Stella Duce 1 Yogyakarta, di mana saya mulai membangun fondasi yang kuat di bidang hukum, properti, dan teknologi.
+                        </p>
+<p>
+                            Perjalanan saya bukan sekadar mengejar gelar, melainkan sebuah misi untuk mengintegrasikan ketelitian hukum profesi Notaris dengan kelincahan bisnis properti modern yang didukung oleh efisiensi teknologi.
+                        </p>
+</div>
+<!-- Horizontal Timeline -->
+<div class="pt-12">
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-8">Pendidikan</h3>
+<div class="relative flex justify-between items-start">
+<div class="absolute top-[14px] left-0 w-full h-[1px] timeline-line"></div>
+<!-- Node 1 -->
+<div class="relative z-10 flex flex-col items-center text-center w-1/3">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center mb-4 ring-8 ring-surface-container-low">
+<div class="w-2 h-2 bg-on-primary rounded-full"></div>
+</div>
+<span class="font-label-md text-label-md text-primary">SD N 1 Buntu</span>
+</div>
+<!-- Node 2 -->
+<div class="relative z-10 flex flex-col items-center text-center w-1/3">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center mb-4 ring-8 ring-surface-container-low">
+<div class="w-2 h-2 bg-on-primary rounded-full"></div>
+</div>
+<span class="font-label-md text-label-md text-primary">SMP Bhakti Mulia</span>
+</div>
+<!-- Node 3 -->
+<div class="relative z-10 flex flex-col items-center text-center w-1/3">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center mb-4 ring-8 ring-surface-container-low">
+<div class="w-2 h-2 bg-on-primary rounded-full"></div>
+</div>
+<span class="font-label-md text-label-md text-primary">SMA Stella Duce 1 Yk</span>
+<span class="text-xs font-label-md text-secondary mt-1">SEKARANG</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision & Business Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter" id="vision">
+<div class="max-w-container-max mx-auto space-y-section-gap-mobile">
+<!-- Notary Vision -->
+<div class="text-center max-w-3xl mx-auto space-y-6">
+<h2 class="font-headline-md text-headline-md text-primary">Visi Kenotariatan</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Mewujudkan kepastian hukum melalui integritas yang tak tergoyahkan dan pelayanan yang adaptif terhadap perubahan zaman.
+                    </p>
+<div class="flex flex-wrap justify-center gap-8 pt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Integritas</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">fact_check</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Ketelitian</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">gavel</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Pelayanan Hukum</span>
+</div>
+</div>
+</div>
+<!-- Business Bento Grid -->
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8 order-2 md:order-1">
+<h2 class="font-headline-md text-headline-md text-primary">Jaringan Kos Nasional</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Mengelola 12 cabang properti kos di seluruh Indonesia dengan standar kenyamanan tinggi dan manajemen profesional. Fokus utama kami adalah menciptakan ekosistem hunian yang mendukung produktivitas dan kesejahteraan penghuni.
+                        </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container border border-outline-variant/30 text-center">
+<div class="text-3xl font-display-lg text-primary mb-2">12</div>
+<div class="font-label-md text-label-md text-secondary uppercase tracking-widest">Cabang</div>
+</div>
+<div class="p-6 bg-surface-container border border-outline-variant/30 text-center">
+<div class="text-3xl font-display-lg text-primary mb-2">Indonesia</div>
+<div class="font-label-md text-label-md text-secondary uppercase tracking-widest">Jangkauan</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 order-1 md:order-2">
+<div class="space-y-4">
+<div class="aspect-square bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Minimalist modern interior design of a high-end studio apartment with warm lighting, soft beige textures, and sage green decorative elements. The room feels airy, professional, and comfortable, showcasing high management standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBItE9rfxadqj3JGY_KAycLrF0hwFnYvI82COMIVUTCRARO2Uap4YdDNl-8x9VmQkeJ3ZBPn3FabCw9i_YQc39dAsG01zqDPyoW5-aMtHsfHlOgog23yuYMhtvQfJMBnq4uTKsrW_XGyTWvung7VDPf7v3axbpl8_tUch7qU5skrRs76w4arry5-hS4kUETeT2vrs18TZsma8OL3DQiUJvincDuWbfs-AwR1TiR-aS5AeGYdFsjkeAumcvVsYCxyNte-GCIPHWVVw"/>
+</div>
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Detail shot of an architectural facade of a modern residential complex in Indonesia, featuring clean lines, large windows, and lush tropical greenery integrated into the design. Bright day-time lighting with soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt7w0bKYnP218MhsZUJIoy_HcjffVzNXY4mT2iFrpnUE_IsA9qEok175n-TdvazRZdtT7WGHp2BUciXjGrnnKmaxMPhOOXdrFRM11vCXpVfXsgS53Jav72WDNRuA2_NMfRtsgLu8sEF79cJJCm_gD1LznbkhpleTp9-zLBQC_kUe3hD2QjJ2D-lstaoSL3DtnWmhMmjskU5eRRChxb82JaveLMIYpPI2VOuhCZX_RBWu4KRD5I8ceIqZkk4UYLbF2f91IKud6eog"/>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A well-organized common area in a premium co-living space, featuring minimalist furniture, soft textile textures, and a calm, studious atmosphere. Subtle branding accents in sage green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqLD0SzZ_0s_XdKXYLHj3nKJ8emAONXjfyRFrx4-w8bjqvIKuTuHanhQQL-s_yC0NpyshVxtPyT6ZLO13bptgev8436KIxdM3ns9QeY1fSWhTl6fL1WJqWoAsOnr3WUgugo96X1OPwY6IvrWtDj2mU-8PaIWrA9nxT4nMJvW5-OBquliX91MJVBO6jUbfrQAcRHyNixRV3kMBqCJrqye9i63iuz5lmsNLhCRc9pLFw6R4G-M9zHhUwSf1L5MkMa6rlCLeAQyZ7Xw"/>
+</div>
+<div class="aspect-square bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A macro shot of architectural blueprints laid out on a soft beige desk next to a high-end laptop and a small succulent, representing professional property management and planning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJV_akoDo5DR8oR1rTstBkXrwA7yT1dDU2Roemo8m3Se_pt9YeqlC7DdRalxCGjKoymTpyu910B86_euhuzvPUgqHOyYQVfInhQJKTX_7JUclTb42ZCG9FFkUK41106xHgG_67w_yQmqfC7UjcmTlUwBw7I1QGxFH_LnXSHDPk6k3ZBfOEhmhcADmyonO7DKxlXcaNuLqoYt4t7Y6iQh6OMnmq8lLCeYdfeTl5q5g-6CmOiEf2YskVIW_gjc47JUf3B-XeqN0dkw"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slidecase (Portfolio) Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container overflow-hidden" id="portfolio">
+<div class="max-w-container-max mx-auto px-gutter mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Portfolio Digital</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Eksplorasi di persimpangan kreativitas visual dan logika pemrograman.</p>
+</div>
+<div class="relative">
+<div class="flex gap-8 px-gutter overflow-x-auto hide-scrollbar pb-12 snap-x snap-mandatory" id="slidecase">
+<!-- Slide 1 -->
+<div class="flex-none w-[85vw] md:w-[600px] snap-center">
+<div class="bg-surface p-8 border border-outline-variant/30 space-y-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-video bg-primary-container/20 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist UI/UX design mock-up on a browser screen, showcasing elegant typography in Source Serif 4 and Hanken Grotesk. The layout uses Sage Green and Soft Beige color tokens, presenting a high-end digital dashboard for legal services." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ4gy7AHX1XpFnKtIXtD1eCIdY3K9Qyv0V7D-lAHq-QhDCE7p9pvFMMuLG4mXyyOqvgp4KNYnqsjc4nLnlEGxalVcra6diDjHlR9L8e72Rw4z3V1_zBAi_A15UR98yd2Kol-I1mc4upCiraQbAzZhWI1m_F_YK_I-yZEPtdFTwPPy2E_dbGoU6PJHscow4Xtvoqp8aW-2xr6YNSDWRVznodGVlO_Y-WKs3-16IMJcgZzENy470tTisGrGIhCMumD3TUY-F8dHbyw"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Eksplorasi UI/UX HTML &amp; CSS</h3>
+<p class="text-on-surface-variant mb-6">Penerapan standar desain modern untuk platform layanan hukum digital yang intuitif dan elegan.</p>
+<div class="flex gap-3">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant font-label-md text-label-md rounded-full">Tailwind</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant font-label-md text-label-md rounded-full">UX Design</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="flex-none w-[85vw] md:w-[600px] snap-center">
+<div class="bg-surface p-8 border border-outline-variant/30 space-y-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-video bg-secondary-container/20 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up aesthetic shot of a code editor window displaying well-structured C++ code for a retail checkout system. The code is clean and organized, set against a dark editor theme with soft ambient light reflecting on the screen edge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfOa1rLaKiwgGRCNyuPdW58voQ6NMSa2QHz2ogBdNuqnq7ypsaRaCnfJsetrs8ahZOewrvh1tzzMXvnf9D-V1GYcgqjIhR_5AXU1cNGY05l8EgqcX_kknc-wsH3CoEZCG_sW4oJoW__oY_YvR_8NR3K-UgUqnwaRrBzUKQy4ZRGmTjerikU3Q4gWOQrLEMs76Tx8I2_127cM7kjwBoSPWYO7MMKC5OaxwEPsD7YBJ2InRpZfuZnWcdLIrO1XvZodaO6ZU1R5N2dw"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Logika Pemrograman: SantiMart Cashier</h3>
+<p class="text-on-surface-variant mb-6">Pengembangan logika sistem kasir efisien menggunakan C++, fokus pada presisi perhitungan dan integritas data.</p>
+<div class="flex gap-3">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant font-label-md text-label-md rounded-full">C++</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant font-label-md text-label-md rounded-full">Logic</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="flex-none w-[85vw] md:w-[600px] snap-center">
+<div class="bg-surface p-8 border border-outline-variant/30 space-y-6 shadow-sm hover:shadow-md transition-shadow h-full flex flex-col">
+<div class="flex-grow aspect-video bg-surface-container-highest flex flex-col items-center justify-center border-2 border-dashed border-outline-variant/40 text-center p-8">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-4">construction</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Proyek Mendatang</h3>
+<p class="text-on-surface-variant italic">Sedang dalam pengembangan...</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation Dots -->
+<div class="flex justify-center gap-3 mt-8">
+<button class="w-3 h-3 rounded-full bg-primary"></button>
+<button class="w-3 h-3 rounded-full bg-outline-variant hover:bg-primary/50 transition-colors"></button>
+<button class="w-3 h-3 rounded-full bg-outline-variant hover:bg-primary/50 transition-colors"></button>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter" id="contact">
+<div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary">Mari Berdiskusi</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Tertarik untuk berkolaborasi dalam proyek properti, teknologi, atau sekadar bertukar pikiran? Saya selalu terbuka untuk peluang baru.
+                    </p>
+<div class="space-y-6 pt-4">
+<a class="flex items-center gap-4 group" href="mailto:hello@chrisanti.com">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">hello@chrisanti.com</span>
+</a>
+<a class="flex items-center gap-4 group" href="#">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">link</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">LinkedIn Profile</span>
+</a>
+</div>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-secondary uppercase tracking-wider">Nama Lengkap</label>
+<input class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-all py-3 px-0 font-body-md" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-secondary uppercase tracking-wider">Email</label>
+<input class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-all py-3 px-0 font-body-md" placeholder="email@contoh.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-secondary uppercase tracking-wider">Pesan</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-all py-3 px-0 font-body-md resize-none" placeholder="Tuliskan pesan Anda di sini..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-label-md text-label-md uppercase tracking-widest hover:opacity-90 transition-all mt-4" type="submit">
+                        Kirim Pesan
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container py-section-gap-mobile md:py-16">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-display-lg text-headline-sm text-primary">Chrisanti</span>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Chrisanti. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for active header state
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+
+            // Simple section highlighting logic
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a.font-label-md');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                link.classList.add('text-on-surface-variant');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                    link.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+
+        // Carousel Scroll Logic
+        const slidecase = document.getElementById('slidecase');
+        const dots = document.querySelectorAll('.flex.justify-center.gap-3.mt-8 button');
+
+        slidecase.addEventListener('scroll', () => {
+            const scrollPercent = slidecase.scrollLeft / (slidecase.scrollWidth - slidecase.clientWidth);
+            const activeIndex = Math.round(scrollPercent * (dots.length - 1));
+            
+            dots.forEach((dot, index) => {
+                if (index === activeIndex) {
+                    dot.classList.add('bg-primary');
+                    dot.classList.remove('bg-outline-variant');
+                } else {
+                    dot.classList.add('bg-outline-variant');
+                    dot.classList.remove('bg-primary');
+                }
+            });
+        });
+    </script>
+</body></html>
